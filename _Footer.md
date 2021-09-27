@@ -1,1 +1,1 @@
-Custom footer
+Custom footer, set once and it's persistent across all Wiki pages
