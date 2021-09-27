@@ -13,3 +13,5 @@ There is other supported Wiki syntax too, don't worry.
 ```
 And code blocks, etc.
 ```
+
+You can delete non-"Home" wiki pages as well.
